@@ -251,6 +251,23 @@ body {
 
 /* Desktop Styles - 1200px and up */
 @media (min-width: 1200px) {
+    .header {
+        padding: 40px 0 20px;
+    }
+
+    .nav-list {
+        padding: 0 40px;
+    }
+
+    .about-section {
+        padding-top: 10px;
+        /* less space above About */
+    }
+
+    .about-container {
+        padding-left: 117px;
+    }
+
     .about-content {
         flex-direction: row;
         align-items: flex-start;
@@ -291,6 +308,10 @@ body {
 
 /* Tablet Styles - 768px to 1199px */
 @media (min-width: 768px) and (max-width: 1199px) {
+    .header {
+        padding: 40px 0 20px;
+    }
+
     .header .container {
         flex-direction: column;
         gap: 30px;
@@ -302,6 +323,11 @@ body {
 
     .nav-link {
         font-size: 20px;
+    }
+
+    .about-section {
+        padding-top: 30px;
+        /* less space above About */
     }
 
     .about-header {
